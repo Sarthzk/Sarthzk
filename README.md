@@ -8,7 +8,7 @@ Third-year Computer Engineering student at DYPIT, Pune (SPPU · GPA 8.35). I bui
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Internship Tracker](https://github.com/Sarthzk/internship-tracker)** · [Telegram](https://t.me/tech_internships) | Auto-updated list of tech internships in India from 160+ company career pages, with Telegram alerts to 400+ students. Polite async fetching, failure-safe listing state, LLM extraction checked against the source text, 477 offline tests | Python · httpx · Pydantic · Groq · GitHub Actions |
+| **[Internship Tracker](https://github.com/Sarthzk/internship-tracker)** · [Telegram](https://t.me/tech_internships) | Auto-updated list of tech internships in India from 160+ company career pages, with Telegram alerts to 500+ students. Polite async fetching, failure-safe listing state, LLM extraction checked against the source text, 477 offline tests | Python · httpx · Pydantic · Groq · GitHub Actions |
 | **[Roastify](https://github.com/Sarthzk/Roastify)** · [live](https://roastify-two.vercel.app/) | AI profile roaster for GitHub, LinkedIn, Instagram and resumes. Streams roasts over SSE, secures user data with Supabase Auth + Postgres RLS, rate-limits per IP and per account on Redis | React 19 · Groq (GPT-OSS 120B) · Supabase · Upstash Redis · Vercel |
 | **[Med-Sync](https://github.com/Sarthzk/medsync-rag)** | RAG assistant for medical reports: upload a PDF, ask questions, get answers grounded in your own documents | Next.js · TypeScript · FastAPI · LangChain · ChromaDB |
 | **[Financy](https://github.com/Sarthzk/financy-react)** | Personal finance tracker with real-time sync, multi-chart dashboards and CSV import/export | React · Firebase · Chart.js · Tailwind |
